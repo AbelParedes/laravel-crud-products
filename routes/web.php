@@ -2,6 +2,7 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ProductController;
+use App\Http\Controllers\ExtinguisherController;
 /*
 |--------------------------------------------------------------------------
 | Web Routes
@@ -27,3 +28,6 @@ Route::get('/', function () {
 // PUT/PATCH /products/{product} -> update  (actualizar uno existente)
 // DELETE /products/{product} -> destroy (eliminar uno)
 Route::resource('products', ProductController::class);
+// Rutas para Extintores
+Route::resource('extinguishers', ExtinguisherController::class);
+
